@@ -2,52 +2,52 @@
   "estaciones": [
     {
       "nombre": "La Plata",
-      "altura": 1.44,
-      "fechaHora": "02:30",
+      "altura": 0.73,
+      "fechaHora": "07:50",
       "tendencia": "BAJANDO",
       "vientoActual": null,
       "vientoDireccion": "S/D",
       "fechaHoraViento": "",
       "historialAltura": [
         {
-          "hora": "01:00",
-          "valor": 1.64
+          "hora": "06:20",
+          "valor": 0.87
         },
         {
-          "hora": "01:10",
-          "valor": 1.65
+          "hora": "06:30",
+          "valor": 0.86
         },
         {
-          "hora": "01:20",
-          "valor": 1.65
+          "hora": "06:40",
+          "valor": 0.85
         },
         {
-          "hora": "01:30",
-          "valor": 1.63
+          "hora": "06:50",
+          "valor": 0.83
         },
         {
-          "hora": "01:40",
-          "valor": 1.6
+          "hora": "07:00",
+          "valor": 0.82
         },
         {
-          "hora": "01:50",
-          "valor": 1.58
+          "hora": "07:10",
+          "valor": 0.79
         },
         {
-          "hora": "02:00",
-          "valor": 1.53
+          "hora": "07:20",
+          "valor": 0.78
         },
         {
-          "hora": "02:10",
-          "valor": 1.5
+          "hora": "07:30",
+          "valor": 0.77
         },
         {
-          "hora": "02:20",
-          "valor": 1.48
+          "hora": "07:40",
+          "valor": 0.74
         },
         {
-          "hora": "02:30",
-          "valor": 1.44
+          "hora": "07:50",
+          "valor": 0.73
         }
       ],
       "historialViento": []
